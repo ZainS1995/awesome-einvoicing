@@ -103,6 +103,8 @@ Tools that present themselves as a validator, converter, generator or API. **Not
 
 - [ITB — Commission eInvoice Validator](https://www.itb.ec.europa.eu/invoice/upload) — H1 « eInvoice Validator » ; types `cii` / `ubl` / `credit` labelled « release 1.3.17 ». REST `POST https://www.itb.ec.europa.eu/vitb/rest/invoice/api/validate` (HEAD 405). Not a GitHub repo.
 
+- [Kodenova — UAE PINT AE invoice validator](https://kodenova.com/tools/uae-pint-ae-invoice-validator/) — H1 « UAE PINT AE e-invoice validator » ; meta description « Free UAE PINT AE validator: check your XML against common PINT AE validation rules (CustomizationID, Peppol 0235, TRN/TIN, tax categories, AED totals). » ; page states « The XML is read by your own browser. Nothing is sent to Kodenova or anyone else. » and that its checks « are not the official PINT AE rule IDs ». Price [non-mesure]. Submitted by the operator.
+
 - [Kontevia — E-Rechnung prüfen](https://kontevia.de/tools/e-rechnung-pruefen) — H1 « E-Rechnung prüfen: XRechnung und ZUGFeRD Validator online, ohne Upload » ; page states « Kostenlos, ohne Anmeldung » and « Die Prüfung läuft in Ihrem Browser, die Datei wird nicht hochgeladen » ; « Der Prüfer ist keine Schematron-Validierung ». Price [non-mesure].
 
 - [Mustangproject — CLI validate](https://www.mustangproject.org/commandline/) — home: « Mustangproject 2.26.0 was released on 25.08.2026 » ; « Support for ZUGFeRD 2.5.2 (=Factur-X 1.09.2, #1216) » (2.25.0 note). CLI page: Validate + `Mustang-CLI-2.26.0.jar`. CLI **not executed** this run (`[non-mesure]` runtime).
